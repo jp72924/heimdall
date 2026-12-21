@@ -1,6 +1,6 @@
 # Heimdall - RFID Lock Management System
 
-Heimdall is a Django-based web application designed to manage remote RFID locking systems. It provides a centralized interface for controlling access, managing user accounts, and monitoring hardware status via a web interface.
+Heimdall is a Django-based web application designed to manage remote RFID locking systems (built for **Hotel Jirahara**, 2024, integrating Arduino/IoT devices). It provides a centralized interface for controlling access, managing user accounts, and monitoring hardware status via a web interface.
 
 ## Overview
 
@@ -25,8 +25,8 @@ Follow these steps to set up the project on your local machine.
 Open a terminal (Anaconda Prompt on Windows) and run:
 
 ```bash
-git clone https://github.com/jp72924/rfid-rlms-api.git
-cd rfid-rlms-api
+git clone https://github.com/jp72924/heimdall.git
+cd heimdall
 ```
 
 #### 2. Create the Conda environment
@@ -121,4 +121,4 @@ If you get errors about missing tables or conflicting migrations, try:
 - [Django documentation](https://docs.djangoproject.com/ "Django documentation")
 - [Conda user guide](https://docs.conda.io/projects/conda/en/latest/user-guide/ "Conda user guide")
 
-If you encounter any problems not covered here, please open an issue on the [Github Repository](https://github.com/jp72924/rfid-rlms-api/issues "Github Repository").
+If you encounter any problems not covered here, please open an issue on the [GitHub Repository](https://github.com/jp72924/heimdall/issues "GitHub Repository").
