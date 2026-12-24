@@ -1,6 +1,12 @@
 # Heimdall - RFID Lock Management System
 
-Heimdall is a Django-based web application designed to manage remote RFID locking systems (built for **Hotel Jirahara**, 2024, integrating Arduino/IoT devices). It provides a centralized interface for controlling access, managing user accounts, and monitoring hardware status via a web interface.
+Heimdall is a Django-based web application designed to manage remote RFID locking systems (built for **Hotel Jirahara**, 03/2024–06/2024, integrating Arduino/IoT devices). It provides a centralized interface for controlling access, managing user accounts with role-based access control (RBAC), and monitoring hardware status over the local network (LAN).
+
+## Problem & Architecture Context
+
+- **Legacy problem:** The hotel operated **120** older insert and local-storage RFID locks (**Vingcard / ASSA ABLOY AB**) experiencing frequent battery and memory failures, requiring **daily reprogramming** at high recurring time and logistics cost.
+- **Solution:** Remotely administrable RFID locks operating within the hotel's private local network (LAN), managed instantaneously through a Django + WeasyPrint web interface with **role-based access control (RBAC)** and centralized user/hardware management.
+- **Operational status:** Remains **in use and fully operational** (confirmed December 2026).
 
 ## Overview
 
